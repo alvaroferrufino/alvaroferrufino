@@ -45,7 +45,8 @@ I am completing an **AI Engineering** specialization at 4Geeks Academy (final ca
 
 ## 📫 Connect With Me
 
-- 💼 **LinkedIn:** [linkedin.com/in/alvaro-ferrufino](https://www.linkedin.com/in/alvaro-ferrufino/) *(confirma tu URL exacta antes de guardar)*
+- ✉️ **Email:** [alvaroferrufino@hotmail.com](mailto:alvaroferrufino@hotmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/alvaro-ferrufino](https://www.linkedin.com/in/alvaro-ferrufino/)
 - 💻 **GitHub:** [@alvaroferrufino](https://github.com/alvaroferrufino)
 
   
