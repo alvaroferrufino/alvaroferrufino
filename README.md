@@ -25,8 +25,8 @@ I am completing an **AI Engineering** specialization at 4Geeks Academy (final ca
   * UI architecture & Atomic Design, mobile-first responsive layouts (Grid, Flexbox, Tailwind breakpoints), semantic HTML5 & ARIA accessibility (`role="dialog"`, `aria-invalid`, `role="alert"`), native HTML5 form validation, and dynamic Vanilla JS flows (conditional/cascading fields, multi-step state persistence, and `blur` validation).
 * **Module 2 — Command Line, Git & GitHub:**
   - File system hierarchy and relative/absolute path resolution, Bash CLI navigation and file manipulation (`pwd`, `cd`, `ls`, `mkdir`, `cp`, `mv`, `rm`, `cat`, `grep`), Git version control workflows (`status`, `add`, `commit`, `switch`, `stash`, `revert`, `reset`, `merge`, `rebase`, simplified Gitflow), and GitHub collaboration (remotes, Issues, Pull Requests, code reviews, conflict resolution, and fork/upstream workflows).
-* **Module 3 —Personal assistants with Openclaw**
-  — Set up a 24/7 Linux VPS with SSH and VS Code Remote SSH, configured a secured OpenClaw agent on LiteLLM (`openai/gpt-6-luna`), and integrated Telegram channels, skills, security controls, and Zapier MCP workflows for Google Docs and Google Calendar
+* - Module 3 — Personal Assistants with OpenClaw:
+  - 24/7 Linux VPS setup with SSH and VS Code Remote SSH, secured OpenClaw agent configuration on LiteLLM (`openai/gpt-6-luna`), and Telegram channels, skills, security controls, and Zapier MCP workflows for Google Docs and Google Calendar.
   
 * *Upcoming modules from the AI Engineering syllabus will be documented progressively.*
 
