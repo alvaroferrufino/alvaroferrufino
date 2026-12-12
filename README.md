@@ -40,6 +40,7 @@ I am completing an **AI Engineering** specialization at 4Geeks Academy (final ca
 
 ### 2. Individual Projects & Exercises
 * 🔗 **[`influencer-analytics-dashboard`](https://github.com/alvaroferrufino/influencer-analytics-dashboard)** — Mobile-first responsive analytics dashboard built with semantic HTML5 and Tailwind CSS v4 (KPI summary block, performance drivers, and operational tables/alerts).
+* 🔗 alvaroferrufino-openclaw-connection — OpenClaw assistant workspace (Chaski) with operating guidelines, modular skill specs (`daily-ops-briefing`, `github-weekly-digest`, `smart-doc-drafter`), and integration evidence screenshots.
 
 ---
 
