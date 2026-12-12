@@ -1,23 +1,51 @@
-# Hi, I'm Alvaro Pablo Ferrufino Buezo
+# Hi, I'm Alvaro Pablo Ferrufino Buezo 👋
 
-🔭 I am currently completing an **AI Engineering** specialization at 4Geeks Academy (with my final capstone project scheduled for February 2027), building practical technical foundations across web interfaces, data workflows, and AI-assisted applications as I prepare for AI engineering roles and UK MSc applications in Artificial Intelligence.
+I am completing an **AI Engineering** specialization at 4Geeks Academy (final capstone project scheduled for February 2027), building practical technical foundations across web interfaces, data workflows, and AI-assisted applications as I prepare for AI engineering roles and UK MSc applications in Artificial Intelligence.
 
-## Modules & Projects
+- 🎓 **Background:** MSc in Project Management (Politecnico di Milano) & BSc in Business Administration, with hands-on operations and logistics experience across Europe and South America.
+- 🌱 **Currently training in:** Python, SQL, Pandas, NumPy, Tailwind CSS, JavaScript/TypeScript, and AI engineering workflows.
+- 🎯 **Focus:** Applying data, automation, and AI to solve operational and supply chain problems.
 
-### Module 1: Web UI Fundamentals (Tailwind CSS & Vanilla JS)
-* **What I covered:**
-  * **UI Architecture & Layout Structure:** Designing wireframes/layouts prior to styling, navigation patterns (topbar, sidebar, bottombar), single-page visual hierarchy, and Atomic Design concepts (atoms, molecules, organisms, templates, pages).
-  * **Responsive Design & Tailwind CSS:** Mobile-first workflows, viewport configuration, media queries, CSS Grid and Flexbox, and Tailwind CSS responsive breakpoints (`sm:`, `md:`, `lg:`, `xl:`, `2xl:`).
-  * **Semantic Components & Accessibility (ARIA):** Structuring reusable UI components (cards, modals, and form controls) with semantic HTML elements alongside ARIA attributes (`role="dialog"`, `aria-modal="true"`, `aria-labelledby`, `aria-describedby`, `aria-invalid`, `role="alert"`) and focus/keyboard handling.
-  * **Form Design, UX & Native Validation:** Building clean, minimal forms, avoiding redundant/irrelevant/premature fields, applying progressive disclosure and password show/hide toggles, and using semantic input types (`text`, `email`, `tel`, `url`, `password`, `radio`, `checkbox`, `select`, `textarea`, `date`, `number`), `autocomplete`, and native HTML5 validation (`required`, `type`, `pattern`, `min`/`max`, `minlength`/`maxlength`).
-  * **Dynamic Vanilla JavaScript Flows:** Handling `change`, `input`, `click`, and `blur` events to build conditional fields (hiding, resetting values, and removing `required` when hidden), dependent/cascading dropdowns (including loading states), multi-step forms with `checkValidity()`, progress/button sync, state persistence (`collectStepData` and `populateStepData`), review steps, modal focus management (`Escape` and backdrop close), and `blur`-based custom validation.
-#### 1. Individual Projects & Course Exercises
-* [`influencer-analytics-dashboard`](https://github.com/alvaroferrufino/influencer-analytics-dashboard) — Mobile-first responsive analytics dashboard built with semantic HTML5 and Tailwind CSS v4 during coursework, organized into three structured sections (top KPI summary block, middle performance drivers block, and bottom operational tables/lists/alerts) for multi-platform creator and sales metrics.
-* Additional standalone training exercises (`excuses-generator-with-prompts`, `exercise-postcard`) are being reviewed and documented accurately without overstating their scope.
+---
 
-#### 2. Transversal Company Project & Subprojects (`TrackFlow`)
-* **About TrackFlow:** A last-mile delivery and warehouse management company (founded in 2009 in Los Angeles, operating across the US and Spain with warehouses in Los Angeles and Zaragoza and tech leadership in Zaragoza, ~130 employees, ~€9M annual revenue), acting through the internal *TrackFlow Tech* unit to address cross-border operational and technical bottlenecks across Warehouse Operations, Last Mile & Carriers, Reverse Logistics, Customer Experience, Commercial/CRM, People, Technology, and Executive Leadership—spanning unified inventory/tracking APIs, order ingestion, carrier routing, returns workflows, RAG/support agents, telemetry, and executive reporting. *(Coursework exercises, prototypes, and conceptual ideas are documented transparently and are not presented as production systems.)*
-* [`alvaroferrufino-monorepo-trackflow`](https://github.com/alvaroferrufino/alvaroferrufino-monorepo-trackflow) — Monorepo for the *TrackFlow* scenario, including:
-  * **Initial Company Selection & Conceptual Ideation (`company-choice.md`):** Bilingual analysis of why *TrackFlow* was chosen and early automation/AI ideas across warehouse operations, technology, and last-mile/carrier workflows.
-  * **Milestone 1 (`hito-1-trackflow`):** Responsive, mobile-first public landing page (`index.html`) with semantic HTML5, Tailwind CSS utility classes, ARIA attributes, and Schema.org markup, plus a separate application/registration page (`application.html`) backed by `validation.js` aligned with domain rules in `BRIEFING.md` and audited for performance/accessibility.
+## 🛠️ Tech Stack & Tools (In Training & Practice)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+## 📚 Modules Completed & In Progress
+
+* **Module 1 — Web UI Fundamentals (Tailwind CSS & Vanilla JS):**
+  * UI architecture & Atomic Design, mobile-first responsive layouts (Grid, Flexbox, Tailwind breakpoints), semantic HTML5 & ARIA accessibility (`role="dialog"`, `aria-invalid`, `role="alert"`), native HTML5 form validation, and dynamic Vanilla JS flows (conditional/cascading fields, multi-step state persistence, and `blur` validation).
+* **Module 2 — Command Line, Git & GitHub:**
+  * Linux bash filesystem navigation and terminal challenges, SSH basics, Git version control workflows (`status`, `add`, `commit`, `push`, branching), and Markdown portfolio documentation.
+* *Upcoming modules from the AI Engineering syllabus will be documented progressively.*
+
+---
+
+## 📂 Portfolio Projects
+
+### 1. Transversal Company Project (`TrackFlow`)
+* **Context:** *TrackFlow* is a cross-border last-mile delivery and warehouse management scenario (US & Spain; warehouses in Los Angeles and Zaragoza, tech team in Zaragoza) focused on solving operational and technical bottlenecks across warehouse inventory, carrier routing, reverse logistics, customer experience, telemetry, and executive reporting. *(All items below are coursework deliverables, prototypes, and conceptual designs rather than production systems.)*
+* 🔗 **[`alvaroferrufino-monorepo-trackflow`](https://github.com/alvaroferrufino/alvaroferrufino-monorepo-trackflow)** — Main monorepo centralizing the *TrackFlow* work:
+  * **Company Selection & Initial Ideation (`company-choice.md`):** Bilingual analysis of *TrackFlow* and conceptual automation/AI proposals across warehouse operations, technology, and last-mile carrier management.
+  * **Milestone 1 (`hito-1-trackflow`):** Mobile-first responsive landing page (`index.html`) with semantic HTML5, Tailwind CSS, ARIA accessibility attributes, and Schema.org markup, plus an application/registration flow (`application.html` + `validation.js`).
+  * **Progressive Subprojects & Learning Notes:** Domain models, inventory/backoffice exercises, authentication flows, incident handling, caching, testing, and structured study notes under `Aprendizaje/`.
+
+### 2. Individual Projects & Exercises
+* 🔗 **[`influencer-analytics-dashboard`](https://github.com/alvaroferrufino/influencer-analytics-dashboard)** — Mobile-first responsive analytics dashboard built with semantic HTML5 and Tailwind CSS v4 (KPI summary block, performance drivers, and operational tables/alerts).
+
+---
+
+## 📫 Connect With Me
+
+- 💼 **LinkedIn:** [linkedin.com/in/alvaro-ferrufino](https://www.linkedin.com/in/alvaro-ferrufino/) *(confirma tu URL exacta antes de guardar)*
+- 💻 **GitHub:** [@alvaroferrufino](https://github.com/alvaroferrufino)
+
   
