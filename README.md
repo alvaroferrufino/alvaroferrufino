@@ -24,7 +24,7 @@ I am completing an **AI Engineering** specialization at 4Geeks Academy (final ca
 * **Module 1 — Web UI Fundamentals (Tailwind CSS & Vanilla JS):**
   * UI architecture & Atomic Design, mobile-first responsive layouts (Grid, Flexbox, Tailwind breakpoints), semantic HTML5 & ARIA accessibility (`role="dialog"`, `aria-invalid`, `role="alert"`), native HTML5 form validation, and dynamic Vanilla JS flows (conditional/cascading fields, multi-step state persistence, and `blur` validation).
 * **Module 2 — Command Line, Git & GitHub:**
-  * Linux bash filesystem navigation and terminal challenges, SSH basics, Git version control workflows (`status`, `add`, `commit`, `push`, branching), and Markdown portfolio documentation.
+  - File system hierarchy and relative/absolute path resolution, Bash CLI navigation and file manipulation (`pwd`, `cd`, `ls`, `mkdir`, `cp`, `mv`, `rm`, `cat`, `grep`), Git version control workflows (`status`, `add`, `commit`, `switch`, `stash`, `revert`, `reset`, `merge`, `rebase`, simplified Gitflow), and GitHub collaboration (remotes, Issues, Pull Requests, code reviews, conflict resolution, and fork/upstream workflows).
 * *Upcoming modules from the AI Engineering syllabus will be documented progressively.*
 
 ---
