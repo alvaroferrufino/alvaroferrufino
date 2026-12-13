@@ -40,6 +40,7 @@ I am completing an **AI Engineering** specialization at 4Geeks Academy (final ca
   * **Company Selection & Initial Ideation (`company-choice.md`):** Bilingual analysis of *TrackFlow* and conceptual automation/AI proposals across warehouse operations, technology, and last-mile carrier management.
   * **Landing page `trackflow`):** Mobile-first responsive landing page (`index.html`) with semantic HTML5, Tailwind CSS, ARIA accessibility attributes, and Schema.org markup, plus an application/registration flow (`application.html` + `validation.js`).  20
   * **Telemetry Design Plan (`docs/telemetry/`):** Designed a telemetry plan (`telemetry-plan.md`) and event schema specification (`event-schemas.json`) with a standard Event Envelope, property allowlists, PII controls, `stream`/`batch` delivery decisions, and risks/exclusions
+  * **Telemetry Frontend Capture (`services/` & `uis/backoffice/`):** Implemented a `POST /telemetry/events` FastAPI stub endpoint with a `TelemetryEvent` Pydantic model and a centralized frontend `TelemetryService` (`track()`) with local queueing, batch/debounce delivery, `navigator.sendBeacon` flush on `visibilitychange`, exponential backoff retries, automatic envelope metadata, PII-safe allowlisted events, and technical/business instrumentation.     21
   * **Progressive Subprojects & Learning Notes:** Domain models, inventory/backoffice exercises, authentication flows, incident handling, caching, testing, and structured study notes under `Aprendizaje/`.
 
 ### 2. Individual Projects & Exercises
